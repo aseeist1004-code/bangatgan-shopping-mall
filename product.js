@@ -2,21 +2,21 @@ export const products = [
     {
         name: '참기름',
         price: 15000,
-        image: 'https://via.placeholder.com/250x250.png?text=참기름'
+        image: 'images/sesame-oil.svg'
     },
     {
         name: '들기름',
         price: 12000,
-        image: 'https://via.placeholder.com/250x250.png?text=들기름'
+        image: 'images/perilla-oil.svg'
     },
     {
         name: '고춧가루',
         price: 10000,
-        image: 'https://via.placeholder.com/250x250.png?text=고춧가루'
+        image: 'images/chili-powder.svg'
     },
     {
         name: '미숫가루',
         price: 8000,
-        image: 'https://via.placeholder.com/250x250.png?text=미숫가루'
+        image: 'images/grain-powder.svg'
     }
 ];
